@@ -14,7 +14,7 @@ public class MemberController {
 	// 회원가입 화면
 	@GetMapping("join")
 	public String join(LocationVo locationVo, Model model) {
-//		회원가입 화면에 지역데이터 넣을때 파라미터로 "LocationVo locationVo" 넣기
+        //회원가입 화면에 지역데이터 넣을때 파라미터로 "LocationVo locationVo" 넣기
       List<LocationVo> locationList = ms.getLocationList(locationVo);
       
       model.addAttribute("locationList" , locationList);
